@@ -6,6 +6,7 @@ alasan saya mengambil perusahaan ini adalar, perusahaan ini saham bergerak secar
 kita akan melihat terlebih dahulu harga sahamnya sehingga dapat diolah, namun disini arena saya menggunakan payton jadi harus instal terlebih dahulu.
 
 ```
-!pip install pandas-datareader
-!pip install yfinance
+!pip install pandas-datareader #digunakan untuk menginstal library pandas-datareader, yang digunakan untuk mengambil data keuangan dari berbagai sumber seperti Yahoo Finance, Google Finance, dan lainnya.
+!pip install yfinance #digunakan untuk menginstal library yfinance, yang memungkinkan Anda mengambil data saham dari Yahoo Finance.
 ```
+<img width="1192" alt="Screenshot 2025-02-04 at 7 43 02 AM" src="https://github.com/user-attachments/assets/066db8df-38d0-48ef-9d44-0f13c2adc27d" />
